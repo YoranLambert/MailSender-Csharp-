@@ -1,0 +1,21 @@
+﻿<Window x:Class="MailSender.wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MailSender.wpf"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button Content="Send" HorizontalAlignment="Left" Height="34" Margin="585,10,0,0" VerticalAlignment="Top" Width="115" Click="Button_Click"/>
+        <TextBox x:Name="TxbUserName" HorizontalAlignment="Left" Height="17" Margin="102,27,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="119"/>
+        <TextBox x:Name="TxbPassword" HorizontalAlignment="Left" Height="17" Margin="342,27,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="137"/>
+        <TextBox x:Name="TxbContent" HorizontalAlignment="Left" Height="293" Margin="102,117,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="646"/>
+        <TextBox x:Name="TxbSubject" HorizontalAlignment="Left" Height="16" Margin="102,74,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="646"/>
+        <TextBox x:Name="TxbReceiver" HorizontalAlignment="Left" Height="17" Margin="102,95,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="646"/>
+        <Label Content="Username" HorizontalAlignment="Left" Height="26" Margin="10,22,0,0" VerticalAlignment="Top" Width="87"/>
+        <Label Content="Pass" HorizontalAlignment="Left" Height="26" Margin="284,22,0,0" VerticalAlignment="Top" Width="53"/>
+        <Label Content="Onderwerp" HorizontalAlignment="Left" Height="23" Margin="10,67,0,0" VerticalAlignment="Top" Width="87"/>
+        <Label Content="Ontvanger" HorizontalAlignment="Left" Height="23" Margin="10,92,0,0" VerticalAlignment="Top" Width="87"/>
+    </Grid>
+</Window>
